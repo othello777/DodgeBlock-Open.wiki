@@ -37,16 +37,12 @@ gained in time (counting 1 per 60 milliseconds) but can be gained other
 ways in certain modes.
 
 ## Important articles
-
-<File:StartScreen.gif> \|[A page about your
-topic](A_page_about_your_topic "wikilink")\|link=DodgeBlock_Wiki
-<File:Mr>. O.png \|[A Main
-Character](A_Main_Character "wikilink")\|link=A Main Character
-<File:Block.jpg> \|[Blocks](Blocks "wikilink")\|link=Blocks
-<File:SettingsMenu.PNG> \|[Settings
-Menu](Settings_Menu "wikilink")\|link=An Important Location
-<File:Placeholder> \|[Modes](Modes "wikilink")\|link=Game Modes
-<File:Shield.jpg> \|[Power-Ups](Power-Ups "wikilink")\|link=Power-Ups
+| - | stuff | - |
+| ----------------------- | ------------------- | ------------------ |
+| [A page about your topic](A_page_about_your_topic "wikilink")\|link=DodgeBlock_Wiki |  [A Main Character](A_Main_Character "wikilink")\|link=A Main Character | [Blocks](Blocks "wikilink")\|link=Blocks |  
+| <File:StartScreen.gif>  |  <File:Mr>. O.png   | <File:Block.jpg>   | 
+| [Settings Menu](Settings_Menu "wikilink")\|link=An Important Location | [Modes](Modes "wikilink")\|link=Game Modes |  [Power-Ups](Power-Ups "wikilink")\|link=Power-Ups |  
+| <File:SettingsMenu.PNG> | <File:Placeholder>  | <File:Shield.jpg>  | 
 
 <mainpage-endcolumn />
 
@@ -58,8 +54,6 @@ Menu](Settings_Menu "wikilink")\|link=An Important Location
 -   [Guides](Help:Contents "wikilink")
 -   [All Help articles](Help:Index "wikilink")
 
-You can also be part of the larger Fandom family of communities. Visit
-[Fandom's Community Central](w:c:community "wikilink")!
 <mainpage-endcolumn />
 
 [Category:Browse](Category:Browse "wikilink")
